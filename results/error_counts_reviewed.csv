@@ -1,0 +1,11 @@
+cause,rules,text_7b,text_14b,vision_7b,hybrid
+ocr_misread,28,18,16,0,26
+misread,0,3,0,10,0
+boundary,1,7,11,1,5
+wrong_pick,11,3,2,2,8
+format,2,2,5,6,0
+missing,6,4,5,0,0
+hallucinated,0,1,0,0,0
+label_noise,0,0,0,2,0
+wrong fields reviewed,48,38,39,21,39
+receipts reviewed,20,20,20,20,20

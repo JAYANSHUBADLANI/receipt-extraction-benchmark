@@ -1,0 +1,42 @@
+system,key,field,gold,pred,raw_pred,auto_tag,reviewed_tag,note
+text_7b,X51005361923,date,2018-01-02,2018-10-01,2018-10-01,hallucinated,misread,OCR o2/O1/2018 turned into a different date
+text_7b,X51005719823,total,46.20,44.62,44.62,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_7b,X51005746203,date,2018-03-01,021-03-2018,021-03-2018,hallucinated,ocr_misread,date copied with OCR noise around it
+text_7b,X51005763999,date,2018-01-06,106 JAN 2018 05:21PM,106 Jan 2018 05:21pm,hallucinated,ocr_misread,date copied with OCR noise around it
+text_7b,X51005806720,date,2018-01-13,13/01201,13/01201,hallucinated,ocr_misread,date copied with OCR noise around it
+text_7b,X51006008206,total,63.90,70.90,70.90,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_7b,X51006327960,date,2017-02-07,07/G2/17,07/G2/17,hallucinated,ocr_misread,date copied with OCR noise around it
+text_7b,X51006329183,total,27.00,29.87,29.87,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_7b,X51006329388,total,165.00,154.00,154.00,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_7b,X51006335818,date,2017-02-06,106 FEB 2017 12:57PM,106 Feb 2017 12:57pm,hallucinated,ocr_misread,date copied with OCR noise around it
+text_7b,X51006502534,total,5.80,6.33,6.33,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_7b,X51006556851,total,84.78,4.69,4.69,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_7b,X51006619764,company,MR.D.I.Y.(KUCHAI) SDN BHD,ABANGAN SNIGHT,ABANGAN SNIGHT,hallucinated,ocr_misread,OCR garbage line copied as the company
+text_7b,X51006619779,total,7.95,9.50,9.50,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_7b,X51006647933,total,83.00,77.00,77.00,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_7b,X51007231364,company,GERBANG ALAF RESTAURANTS SDN BHD,CERBANG ALAF RESTAURANTS SAN BND - LICENSEE OF MCDONALD'S,Cerbang Alaf Restaurants San Bnd - Licensee of McDonald's,hallucinated,boundary,right item with extra printed text such as phone or branch
+text_7b,X51007339638,address,"NO.17-G,JALAN SETIA INDAH (X) U13/X,SETIA ALAM,SEKSYEN U13,40170 SHAH ALAM","SPN BAE BEKBVEN UY3,90170 SHAHALAN,TEL:42","SPN BAe BEKBVEN UY3, 90170 SHAHALAN, TEL: 42",hallucinated,ocr_misread,garbled OCR address copied
+text_7b,X51007846397,date,2018-06-21,"12, JALAN TAMPOI 7/4, KAWASAN PERINDUSTRIAN TAMPOI, 81200 JOHOR BAHRU, JOHOR","12, Jalan Tampoi 7/4, Kawasan Perindustrian Tampoi, 81200 Johor Bahru, Johor",hallucinated,wrong_pick,the address placed in the date field
+text_14b,X51005361908,address,"NO.53,JALAN BESAR,45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",NO.53 JALAN ESAR SELANGOR BATANG LING,NO. 53 JALAN ESAR SELANGOR BATANG LING,hallucinated,ocr_misread,garbled OCR address copied
+text_14b,X51005577191,address,"NO.42,JALAN PBS 14/11,TAMAN PERINDUSTRIAN BUKIT SERDANG,43300 SERI KEMBANGAN,SELANGOR",NO.42 JALAN PES TARIK TAMAN PETALING GARDEN BT SERI KEMBANGAN,NO. 42 JALAN PES TARIK Taman Petaling Garden Bt Seri Kembangan,hallucinated,hallucinated,TAMAN PETALING GARDEN and SERI KEMBANGAN appear nowhere in the OCR text
+text_14b,X51005676537,address,"NO 290,JALAN AIR PANAS,SETAPAK,53200,KUALA LUMPUR",NO 290 JALAN AIR PANAS SETAPAK 53200 KUALA LUMPUR TEL:03-40210276 GST ID:000750673920,NO 290 JALAN AIR PANAS SETAPAK 53200 KUALA LUMPUR TEL : 03-40210276 GST ID : 000750673920,hallucinated,boundary,right item with extra printed text such as phone or branch
+text_14b,X51005806719,total,63.00,84.38,84.38,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_14b,X51006328937,address,"69 JALAN NOVA U5/N,SEKSYEN U5 SUBANG BE",69 JALAN NOVA US/N SESEHEN US SUBANG RETL O8-773ATTH2 PAL O3-78327762,69 JALAN NOVA US/N SESEHEN US SUBANG RETL O8-773ATTH2 PAL O3-78327762,hallucinated,ocr_misread,garbled OCR address copied
+text_14b,X51006329183,total,27.00,29.87,29.87,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_14b,X51006334766,total,59.35,59.99,59.99,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_14b,X51006335818,date,2017-02-06,106 FEB 2017 12:57PM,106 Feb 2017 12:57pm,hallucinated,ocr_misread,date copied with OCR noise around it
+text_14b,X51006387973,company,GERBANG ALAF RESTAURANTS SDN BHD,"GERBANG ALAF RE COURANTS SDN BHD (FORMERLY KNOWN AS GOLDEN ARCHES RESTAURANTS SDN BHD,LICENSEE OF MCDONALD'S)","Gerbang Alaf Re Courants Sdn Bhd (formerly known as Golden Arches Restaurants Sdn Bhd, Licensee of McDonald's)",hallucinated,boundary,right item with extra printed text such as phone or branch
+text_14b,X51006388081,address,"NO.20-A1,JALAN SS6/3,KELANA JAYA,47301 PETALING JAYA SELANGOR D.E",SELANGOR TEL/FAX:- OF - 78800732 TEL:01221443971 GST (0:O60274060032,SELANGOR TEL/FAX :- OF - 78800732 TEL:01221443971 GST (0 : O60274060032,hallucinated,wrong_pick,phone and tax lines taken as the address
+text_14b,X51006414715,address,"LOT G16,PERMAS JAYA JUSCO",LOT G16 PERMAS JAYA JUSCO TEL 07-3889980 FAX 07-3889981,Lot G16 Permas Jaya Jusco Tel 07-3889980 Fax 07-3889981,hallucinated,boundary,right item with extra printed text such as phone or branch
+text_14b,X51006414728,address,"LOT LG10,AEON TAMAN UNIVERSITI SHOPPING CENTER,NO.4,JALAN PENDIDIKAN,TAMAN UNIVERSITI 81300 SKUDAI,JOHOR",LOT LGI0 JALAN PENDIDIKAN AEON TAMAN UNIVERSITI SHOPPING BENTER NO.4 SKUDAI JOHOR,Lot LGI0 Jalan Pendidikan AEON Taman Universiti shopping benter No. 4 Skudai Johor,hallucinated,boundary,right item with extra printed text such as phone or branch
+text_14b,X51006619507,company,GOLDEN ARCHES RESTAURANTS SDN BHD,GOLDEN ARCHES RESTAURANTS SDN BHD (MCDONATA’S DATARAN PAHLAWAN 2(4241)),Golden Arches Restaurants Sdn Bhd (McDonata’s Dataran Pahlawan 2(4241)),hallucinated,boundary,right item with extra printed text such as phone or branch
+text_14b,X51006619567,date,2016-02-02,02ANAG 10:23:36 AM,02ANAG 10:23:36 AM,hallucinated,ocr_misread,date copied with OCR noise around it
+text_14b,X51006619764,company,MR.D.I.Y.(KUCHAI) SDN BHD,ABANGAN SNIGHT,ABANGAN SNight,hallucinated,ocr_misread,OCR garbage line copied as the company
+text_14b,X51006620192,total,8.80,9.90,9.90,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_14b,X51006647933,total,83.00,75.30,75.30,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_14b,X51006647984,address,"NO.72A,JALAN UNIVERSITI,46200,PETALING JAYA,SELANGOR",63&67-P1 BLOCK D THE SUITE JAYA ONE NO.72A JALAN UNIVERSITI PETALING JAYA SELANGOR,63&67-P1 Block D The Suite Jaya One No. 72A Jalan Universiti Petaling Jaya Selangor,hallucinated,boundary,right item with extra printed text such as phone or branch
+text_14b,X51006857137,total,3.30,2.50,2.50,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+text_14b,X51007225406,date,2018-04-05,OS/APR/2018 12:49:11 PM,OS/Apr/2018 12:49:11 pm,hallucinated,ocr_misread,date copied with OCR noise around it
+text_14b,X51007339638,address,"NO.17-G,JALAN SETIA INDAH (X) U13/X,SETIA ALAM,SEKSYEN U13,40170 SHAH ALAM",123 BEKBVEN UY3 90170 SHAHALAN TEL 42 02,123 BEKBVEN UY3 90170 SHAHALAN TEL 42 02,hallucinated,ocr_misread,garbled OCR address copied; the leading 123 is not printed
+text_14b,X51007339638,total,28.00,10.00,10.00,hallucinated,hallucinated,total printed nowhere on the receipt or in the OCR text
+vision_7b,X51007579719,company,SOUP & PORRIDGE,"SOUP & PORRIDGE LOT S10NB & S12NB,RESTORAN JEJANTAS SG.BULOH,ARAH UTARA,PLUS BERHAD","SOUP & PORRIDGE LOT S10NB & S12NB, RESTORAN JEJANTAS SG. BULOH, ARAH UTARA, PLUS BERHAD.",hallucinated,boundary,right item with extra printed text such as phone or branch

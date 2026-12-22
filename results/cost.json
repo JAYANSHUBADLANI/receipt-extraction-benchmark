@@ -1,0 +1,46 @@
+[
+  {
+    "system": "rules",
+    "n": 6,
+    "first_receipt_seconds": 0.31701833399711177,
+    "seconds_per_receipt": 0.3283811168046668,
+    "peak_rss_gb": 0.04726784,
+    "model": "tesseract",
+    "model_size_gb": null,
+    "projected_clean_hours": 0.032929328657356864,
+    "projected_robustness_hours": 0.04560848844509261
+  },
+  {
+    "system": "text_7b",
+    "n": 6,
+    "first_receipt_seconds": 12.526064874982694,
+    "seconds_per_receipt": 9.648761382995872,
+    "peak_rss_gb": 5.128749056,
+    "model": "qwen2.5:7b",
+    "model_size_gb": 4.683087332,
+    "projected_clean_hours": 0.9675563497948638,
+    "projected_robustness_hours": 1.3401057476383156
+  },
+  {
+    "system": "text_14b",
+    "n": 6,
+    "first_receipt_seconds": 30.315288959012832,
+    "seconds_per_receipt": 18.802658408391288,
+    "peak_rss_gb": 9.57825024,
+    "model": "qwen2.5:14b",
+    "model_size_gb": 8.988124069,
+    "projected_clean_hours": 1.8854888015081264,
+    "projected_robustness_hours": 2.61148033449879
+  },
+  {
+    "system": "vision_7b",
+    "n": 6,
+    "first_receipt_seconds": 15.004701041005319,
+    "seconds_per_receipt": 9.91856097500422,
+    "peak_rss_gb": 6.863126528,
+    "model": "qwen2.5vl:7b",
+    "model_size_gb": 5.969245856,
+    "projected_clean_hours": 0.9946112533268121,
+    "projected_robustness_hours": 1.3775779131950305
+  }
+]

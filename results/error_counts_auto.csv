@@ -1,0 +1,7 @@
+auto_tag,hybrid,rules,text_14b,text_7b,vision_7b
+format,221,217,279,205,81
+hallucinated,8,2,22,18,1
+misread,9,4,32,27,14
+missing,61,143,75,68,0
+ocr_misread,324,293,243,237,0
+wrong_pick,137,123,68,87,29
